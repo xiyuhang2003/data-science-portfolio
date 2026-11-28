@@ -10,7 +10,7 @@ I work with Python, pandas and Jupyter to make data cleaning, exploratory analys
 
 **Research question** Where did observed taxi pickups concentrate in Jinan from 12 to 18 September 2013, and how did hourly trip volumes differ between weekdays and weekends?
 
-**Project status** Ongoing. The pickup map comes from the team's presentation. The hourly chart was rebuilt and checked against the team's exported counts.
+**Project status** Ongoing. The pickup map comes from slide 10 of the Team 03 work-in-progress presentation. The hourly chart was rebuilt and checked against the team's exported counts.
 
 ![Log-scale grid of observed Jinan taxi pickups](images/pickups-by-cell.png)
 
@@ -30,4 +30,4 @@ The study covers one week of recorded occupied trips. Unserved demand is outside
 
 ## Project repository
 
-Add the verified public URL before publishing.
+[Jinan taxi GPS analysis and reproducibility files](https://github.com/xiyuhang2003/data-science-project)
