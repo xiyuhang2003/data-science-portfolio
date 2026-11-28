@@ -8,17 +8,17 @@ I work with Python, pandas and Jupyter to make data cleaning, exploratory analys
 
 ## Taxi travel in Jinan
 
-**Research question** Where and when did taxi pickups concentrate during 12-18 September 2013, and how did the weekday and weekend trip profiles differ?
+**Research question** Where did observed taxi pickups concentrate in Jinan from 12 to 18 September 2013, and how did hourly trip volumes differ between weekdays and weekends?
 
-**Project status** Team 03 presented the work in progress. The figures below come from that presentation. Reproduction of the figures from the team's original files is pending.
+**Project status** Ongoing. The pickup map comes from the team's presentation. The hourly chart was rebuilt and checked against the team's exported counts.
 
 ![Log-scale grid of observed Jinan taxi pickups](images/pickups-by-cell.png)
 
-Pickups cluster along central corridors. The map's scale is logarithmic.
+**Figure 1.** Observed pickups cluster along central corridors. The map's scale is logarithmic.
 
 ![Average trips by hour for weekdays and weekends](images/weekday-weekend-trips.png)
 
-The weekday profile shows a deeper drop near 17:00. A shift change is a possible explanation. The figure shows completed trips and cannot separate taxi availability from passenger demand.
+**Figure 2.** At 17:00 Beijing time, the study week averaged **7,566.6 trips per weekday** and **9,512.5 per weekend day**. From 16:00 to 17:00 the averages fell by **19.24%** and **8.69%**, respectively. The cause of the dip remains untested. Both profiles reached about 13,000 trips at 21:00.
 
 ## My contribution
 
@@ -26,7 +26,7 @@ I prepared the first meeting minutes, worked on the introductory video and share
 
 ## Limitations
 
-The study covers one week in September 2013. The GPS records describe observed taxi trips. They cannot establish present-day travel patterns or measure unserved demand.
+The study covers one week of recorded occupied trips. Unserved demand is outside the dataset, and there are no driver-shift records to test what caused the dip. The sample describes that week in September 2013.
 
 ## Project repository
 
