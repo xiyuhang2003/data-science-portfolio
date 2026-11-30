@@ -31,3 +31,8 @@ The study covers one week of recorded occupied trips. Unserved demand is outside
 ## Project repository
 
 [Jinan taxi GPS analysis and reproducibility files](https://github.com/xiyuhang2003/data-science-project)
+
+## CISC7204 coursework
+
+- [Assignment 01: Housing prices and insurance charges](https://github.com/xiyuhang2003/cisc7204-assignment-01). An executed Python notebook compares regression models and distinguishes fit on the full dataset from held-out evaluation.
+- [Assignment 02: Wildfire and automobile sales dashboards](https://github.com/xiyuhang2003/cisc7204-assignment-02). The repository includes two Dash applications, executed chart notebooks, and screenshots of the dashboard controls in use.
